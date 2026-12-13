@@ -1,0 +1,13 @@
+# Compiled Java files and build output
+*.class
+out/
+bin/
+
+# Local extension runtime & private local machine path (telemetrySender.path)
+.github/modernize/
+
+# Environment / secret files (prevent accidental commits)
+.env
+.env.*
+*.pem
+*.key

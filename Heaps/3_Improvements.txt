@@ -1,0 +1,40 @@
+Here are the three improvements in plain language. Round 2 is what we show now, and Round 3 is what we finish later.
+
+1. Zero-migration onboarding with governed updates
+
+The idea: A company shouldn’t have to move all its files into our app before it can use it. It uploads what it already has and starts working. When those documents change later, the app notices and asks a human before changing any rule.
+
+Round 2:
+
+Upload documents, or type rules in by hand, and approve them.
+A Sources page shows a pretend “connected folder” (clearly labelled Simulation).
+Click Check for changes and the app spots that a document has a new version. It shows what changed, and proposes updated rules or facts. Nothing goes live until an admin approves.
+Facts are versioned. A new price replaces the old one, and the old one is kept in the history.
+
+Round 3: Connect to real Google Drive, sync on a schedule, and automatically re-check content when a fact changes. For example, if the price changes from ₹999 to ₹1,099, the app flags the approved poster that used ₹999. It keeps that poster’s earlier approval record, and leaves a battery-only post alone because it never mentioned the price.
+
+2. Context-Aware Brand Brain
+
+The idea: Brand rules depend on the situation. “Be fun and use emojis” is right for Instagram and wrong for an investor deck. The app picks only the rules that fit the situation and tells you why.
+
+Round 2:
+
+Every rule can be limited to certain channels, audiences, regions and content types.
+When you check a draft, the app keeps the matching rules and shows a panel: rules applied and rules skipped, and why.
+Strict rules that can never be overridden are applied first.
+Demo: the same sentence, “We’re the best in the business!”, gets different tone results as an Instagram post and as an investor deck.
+
+Round 3: Handle rules that start or expire on certain dates, allow approved exceptions, and detect two rules that contradict each other (show both to a human). Also rank rules by meaning, not just by tags, and add examples for each channel.
+
+3. Guideline Clarity Auditor
+
+The idea: Many problems come from vague rules, not bad content. “Headlines should be short” means different things to different people. The auditor finds vague rules and helps rewrite them.
+
+Round 2:
+
+It scans the rules for vague words and missing numbers, and also asks Gemini to review them.
+Each problem comes with a short explanation of why it causes inconsistent decisions, a clearer rewrite, and a good and bad example. For instance: “Headlines should be 8 words or fewer. Good: ... Bad: ...”
+If the admin accepts the rewrite, it becomes a new version of the rule.
+The insights page marks rules that creators often reject as possibly unclear.
+
+Round 3: Find contradictions between rules. Learn which rules cause the most disagreement from real review feedback. When a rule changes, show which approved content is affected.
