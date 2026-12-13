@@ -12,4 +12,5 @@ bin/
 *.pem
 *.key
 
-.vscode/*
+# Editor settings
+.vscode/
