@@ -11,3 +11,5 @@ bin/
 .env.*
 *.pem
 *.key
+
+.vscode/*
